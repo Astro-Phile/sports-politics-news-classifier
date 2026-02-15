@@ -92,6 +92,7 @@ CLASSIFICATION: ⚖️ POLITICS
 news_classifier.py
 classification_report.log
 requirements.txt
+Report.pdf
 README.md
 ```
 
